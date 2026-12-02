@@ -1,6 +1,12 @@
 # Motion Analysis DTW Lab powered by Visual3D
 
-[アプリを開く](https://keizoliberalartslab.github.io/MotionAnalysisDTWLab/)
+[アプリを開く（ChatGPTサインイン不要）](https://keizoliberalartslab.github.io/MotionAnalysisDTWLab/)
+
+配布用URL： https://keizoliberalartslab.github.io/MotionAnalysisDTWLab/
+
+[スタンドアロン版ZIPをダウンロード](https://github.com/KeizoLiberalArtsLab/MotionAnalysisDTWLab/releases/latest/download/MotionAnalysisDTWLab-v1.3.3.zip)
+
+Windows・MacでZIPを展開し、中の `index.html` をEdgeまたはChromeで開いてください。必要なライブラリを同梱し、利用時のネット接続・ChatGPTサインインは不要です。
 
 Visual3DのHDF5ファイルから動作波形を読み込み、時間正規化した平均波形をDTWで比較するブラウザアプリです。日本語・English・Italianoに対応しています。
 
